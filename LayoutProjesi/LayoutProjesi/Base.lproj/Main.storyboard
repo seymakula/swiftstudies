@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="23727" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="BYZ-38-t0r">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23721"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--View Controller-->
+        <scene sceneID="tne-QT-ifu">
+            <objects>
+                <viewController id="BYZ-38-t0r" customClass="ViewController" customModule="LayoutProjesi" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="8bC-Xf-vdC">
+                        <rect key="frame" x="0.0" y="0.0" width="414" height="896"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Layout Projesi" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="yGC-JL-FUR">
+                                <rect key="frame" x="20" y="120" width="374" height="20.5"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" misplaced="YES" image="ponyo" translatesAutoresizingMaskIntoConstraints="NO" id="JIJ-Qh-cDf">
+                                <rect key="frame" x="20" y="161" width="384" height="201"/>
+                            </imageView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
+                        <color key="backgroundColor" red="0.80864572605263574" green="0.86078912019729614" blue="0.71751026659956307" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                        <constraints>
+                            <constraint firstItem="JIJ-Qh-cDf" firstAttribute="top" secondItem="8bC-Xf-vdC" secondAttribute="top" constant="16" id="01d-6u-H42"/>
+                            <constraint firstItem="yGC-JL-FUR" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="20" id="8ER-oW-1Vi"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="yGC-JL-FUR" secondAttribute="trailing" constant="20" id="Fco-TR-P1K"/>
+                            <constraint firstItem="yGC-JL-FUR" firstAttribute="top" secondItem="8bC-Xf-vdC" secondAttribute="top" constant="20" id="I2Y-Hq-FfF"/>
+                            <constraint firstItem="yGC-JL-FUR" firstAttribute="top" secondItem="8bC-Xf-vdC" secondAttribute="top" constant="50" id="NYL-ug-1tl"/>
+                            <constraint firstItem="yGC-JL-FUR" firstAttribute="top" secondItem="6Tk-OE-BBY" secondAttribute="top" constant="10" id="Sgl-VZ-QS2"/>
+                            <constraint firstAttribute="trailing" secondItem="yGC-JL-FUR" secondAttribute="trailing" constant="20" id="Ywy-Pn-ct0"/>
+                            <constraint firstItem="yGC-JL-FUR" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="16" id="bpG-tU-Go6"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="yGC-JL-FUR" secondAttribute="trailing" constant="20" id="fev-3s-9el"/>
+                            <constraint firstItem="JIJ-Qh-cDf" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="10" id="kSj-tB-aKt"/>
+                            <constraint firstItem="yGC-JL-FUR" firstAttribute="leading" secondItem="8bC-Xf-vdC" secondAttribute="leading" constant="20" id="kk6-nQ-sOZ"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="yGC-JL-FUR" secondAttribute="trailing" constant="32" id="ode-gx-8g1"/>
+                            <constraint firstAttribute="trailing" secondItem="yGC-JL-FUR" secondAttribute="trailing" constant="20" id="pkq-2I-ZtB"/>
+                            <constraint firstItem="yGC-JL-FUR" firstAttribute="top" secondItem="8bC-Xf-vdC" secondAttribute="top" constant="6" id="raA-Ax-eWS"/>
+                            <constraint firstItem="yGC-JL-FUR" firstAttribute="leading" secondItem="8bC-Xf-vdC" secondAttribute="leading" constant="20" id="t7J-y6-2Yh"/>
+                            <constraint firstItem="JIJ-Qh-cDf" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="20" id="uar-b8-ZNO"/>
+                            <constraint firstItem="JIJ-Qh-cDf" firstAttribute="top" secondItem="yGC-JL-FUR" secondAttribute="bottom" constant="20" id="xdN-t7-6UV"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="JIJ-Qh-cDf" secondAttribute="trailing" constant="20" id="xxn-9z-LoA"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="JIJ-Qh-cDf" secondAttribute="trailing" constant="10" id="yu3-Ij-ytN"/>
+                            <constraint firstItem="yGC-JL-FUR" firstAttribute="top" secondItem="6Tk-OE-BBY" secondAttribute="top" constant="24" id="yxj-6M-s5K"/>
+                        </constraints>
+                    </view>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="139.13043478260872" y="3.3482142857142856"/>
+        </scene>
+    </scenes>
+    <resources>
+        <image name="ponyo" width="2560" height="1440"/>
+    </resources>
+</document>
